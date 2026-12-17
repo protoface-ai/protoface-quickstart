@@ -1,26 +1,28 @@
-# protoface-quickstart
+# Protoface Quickstarts
+
+Start with media generation, LLM inference, or a realtime avatar integration.
 
 ## About Protoface
 
-The Protoface inference platform provides the cheapest AI media generation API for leading video and world models. Generate video with ultra-low-cost hosted inference. Now with the [cheapest Seedance 2.5 API](https://docs.protoface.com/guides/generate-video).
+Protoface provides low-cost APIs for frontier LLMs, generative media, and realtime avatars. Power coding agents, generate video, images, audio, and 3D assets, or add a live avatar to your voice agent—all with one API key. Pay as you go, with no required subscription.
 
-Protoface Realtime provides high-quality, low-cost real-time AI avatars for AI agents, assistants, and applications. Protoface provides the cheapest AI video generation API for leading models, with ultra-low-cost hosted inference for text-to-video and image-to-video generation.
-
-Get a **free** API key at [protoface.com](https://protoface.com/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-quickstart).
+Create an API key at [protoface.com](https://protoface.com/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-quickstart).
 
 Read the docs at [docs.protoface.com](https://docs.protoface.com/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-quickstart).
 
-## Protoface Model Inference Quickstart
+## Media Quickstart
 
-Please visit the model inference quickstart [here](https://docs.protoface.com/guides/model-inference/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-quickstart).
+[Media Quickstart](https://docs.protoface.com/guides/model-inference/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-quickstart) generates a video with curl, Python, or JavaScript. Browse the [Model Catalog](https://docs.protoface.com/guides/models) for video, image, audio, and 3D models.
 
-## Protoface Realtime Quickstarts
+## LLM Quickstart
 
-Protoface Realtime integrates with popular voice AI platforms.
+[LLM Quickstart](https://docs.protoface.com/guides/llm-inference) generates text with DeepSeek V4.1 Flash 1214. Use OpenAI-compatible SDKs, stream responses, or connect OpenCode, Codex CLI, and Claude Code.
 
-Clone a starter repo, add your keys to the environment file, and run.
+## Realtime Quickstarts
 
-If an SDK or plugin is available separately, we've linked to it instead.
+Add a live avatar to your voice agent with [Realtime Quickstart](https://docs.protoface.com/quickstart), or choose an integration below.
+
+Clone a starter repo, add your credentials to the environment file, and run. SDKs and plugins are linked separately where available.
 
 | Platform | Link |
 | --- | --- |
