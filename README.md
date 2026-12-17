@@ -6,11 +6,13 @@ Start with media generation, LLM inference, or a realtime avatar integration.
 
 Protoface provides low-cost APIs for frontier LLMs, generative media, and realtime avatars. Power coding agents, generate video, images, audio, and 3D assets, or add a live avatar to your voice agent—all with one API key. Pay as you go, with no required subscription.
 
-Create an API key in the [Developer dashboard](https://app.protoface.com/api-keys).
+Create an API key at [protoface.com](https://protoface.com/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-quickstart).
+
+Read the docs at [docs.protoface.com](https://docs.protoface.com/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-quickstart).
 
 ## Media Quickstart
 
-[Media Quickstart](https://docs.protoface.com/guides/model-inference) generates a video with curl, Python, or JavaScript. Browse the [Model Catalog](https://docs.protoface.com/guides/models) for video, image, audio, and 3D models.
+[Media Quickstart](https://docs.protoface.com/guides/model-inference/?utm_source=github&utm_medium=referral&utm_campaign=github_docs&utm_content=protoface-quickstart) generates a video with curl, Python, or JavaScript. Browse the [Model Catalog](https://docs.protoface.com/guides/models) for video, image, audio, and 3D models.
 
 ## LLM Quickstart
 
